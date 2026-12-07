@@ -8,7 +8,7 @@ import emailImage from "../../assets/email.png";
 import resumeImage from "../../assets/resume.png";
 import locationImage from "../../assets/location.png";
 import { useState } from "react";
-import resumeFile from "../../assets/resume(placeholder).pdf";
+import resumeFile from "../../assets/resume.pdf";
 
 export function Contact() {
   const [isHovered, setIsHovered] = useState(false);
